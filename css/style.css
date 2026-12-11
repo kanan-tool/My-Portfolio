@@ -594,6 +594,109 @@ main {
   font-size: 12px;
 }
 
+.projects-main {
+  display: block;
+}
+
+.projects-container {
+  width: min(var(--content-width), calc(100% - 64px));
+  margin-inline: auto;
+}
+
+.projects-intro {
+  padding-block: 82px 34px;
+}
+
+.projects-intro h1 {
+  margin: 18px 0 30px;
+  font-size: clamp(38px, 5.4vw, 62px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.055em;
+}
+
+.projects-intro-text {
+  max-width: 850px;
+  padding-left: 20px;
+  border-left: 1px solid rgba(255, 64, 88, 0.45);
+}
+
+.projects-intro-text p {
+  margin: 0;
+  color: #c0c7d2;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.projects-list {
+  display: grid;
+  gap: 18px;
+  padding-block: 8px 82px;
+}
+
+.project-card {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  align-items: center;
+  gap: 28px;
+  padding: 24px;
+  border: 1px solid rgba(255, 64, 88, 0.24);
+  border-radius: 7px;
+  background: rgba(14, 21, 35, 0.82);
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.project-card:hover {
+  border-color: rgba(255, 64, 88, 0.46);
+  background: rgba(14, 21, 35, 0.94);
+}
+
+.project-copy {
+  min-width: 0;
+}
+
+.project-copy .about-card-kicker {
+  margin-bottom: 10px;
+}
+
+.project-copy h2 {
+  margin: 0 0 14px;
+  font-size: 23px;
+  font-weight: 650;
+  letter-spacing: -0.035em;
+}
+
+.project-copy > p:last-child {
+  margin: 0;
+  color: #c0c7d2;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.project-images {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.project-images img {
+  width: 100%;
+  height: 168px;
+  display: block;
+  border: 1px solid rgba(255, 64, 88, 0.28);
+  border-radius: 5px;
+  background: var(--background);
+  object-fit: cover;
+  transition: border-color 160ms ease, transform 160ms ease;
+}
+
+.project-images img:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 64, 88, 0.6);
+}
+
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 4px;
@@ -697,8 +800,21 @@ main {
     width: min(100% - 40px, 560px);
   }
 
+  .projects-container {
+    width: min(100% - 40px, 560px);
+  }
+
   .about-intro {
     padding-block: 62px 25px;
+  }
+
+  .projects-intro {
+    padding-block: 62px 25px;
+  }
+
+  .projects-intro h1 {
+    margin-bottom: 24px;
+    font-size: clamp(38px, 10vw, 54px);
   }
 
   .about-story {
@@ -706,6 +822,14 @@ main {
   }
 
   .about-story p {
+    font-size: 14px;
+  }
+
+  .projects-intro-text {
+    padding-left: 15px;
+  }
+
+  .projects-intro-text p {
     font-size: 14px;
   }
 
@@ -724,6 +848,21 @@ main {
 
   .about-info-card {
     padding: 19px;
+  }
+
+  .projects-list {
+    gap: 15px;
+    padding-block: 7px 60px;
+  }
+
+  .project-card {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 19px;
+  }
+
+  .project-images img {
+    height: clamp(120px, 30vw, 190px);
   }
 
   .certificate-card {
