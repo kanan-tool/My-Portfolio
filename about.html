@@ -4,12 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080d18">
-  <meta name="description" content="Kanan Mahmudlu's background, education, experience, training, skills, and certificates.">
-  <title>About | Kanan Mahmudlu</title>
+  <meta name="description" content="Follow Kanan Mahmudlu's cybersecurity operator journey through education, experience, skills, training, and achievements.">
+  <title>Cyber Ops: The Operator Journey | Kanan Mahmudlu</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/game.css">
   <script src="js/script.js" defer></script>
+  <script src="js/game.js" defer></script>
 </head>
-<body>
+<body class="ops-page">
   <header class="site-header">
     <div class="container header-inner">
       <a class="wordmark" href="index.html" aria-label="Kanan Mahmudlu home">KM<span>.</span></a>
@@ -25,162 +27,334 @@
     </div>
   </header>
 
-  <main class="about-main">
-    <section class="about-intro about-container" aria-labelledby="about-heading">
-      <p class="about-eyebrow"><span aria-hidden="true"></span> ABOUT ME</p>
-      <h1 id="about-heading">My Journey in <span>Technology</span></h1>
-      <div class="about-story">
-        <p>I am a Computer Science student at ADA University. Throughout my time at university, I have had the opportunity to expand my knowledge of IT through different courses and to understand various areas of this field more clearly.</p>
+  <main class="about-main ops-main" data-journey>
+    <p class="ops-storage-notice ops-container" data-storage-notice role="status" aria-live="polite" hidden></p>
 
-        <p>In particular, courses such as Principles of Information Systems, Introduction to Networks, and Programming Principles I have helped me build my knowledge of network technologies, programming, and information systems.</p>
-
-        <p>While completing my Help Desk internship at Cybernet LLC, I became familiar with a real working environment. I had the opportunity to learn how daily tasks are carried out, how technical problems are resolved, and how different departments operate.</p>
-
-        <p>Currently, I am participating in a Red Team course at MilliSec. I am still at the beginning of my cybersecurity journey, and I am gradually expanding my knowledge by working on hands-on labs and learning fundamental concepts.</p>
-
-        <p>My future goal is to become a professional in the cybersecurity field, especially in Red Team operations.</p>
-
-        <p>Besides education and technology, I also love football. In my free time, I enjoy watching football matches and playing football with my friends on mini-pitches. At the same time, I am interested in AI automation and exploring how AI can be used to automate different tasks and processes.</p>
-      </div>
-    </section>
-
-    <section class="about-section about-container" aria-label="Education, experience, and training">
-      <div class="about-card-grid about-card-grid-three">
-        <article class="about-info-card">
-          <p class="about-card-kicker">01 / EDUCATION</p>
-          <h2>Education</h2>
-          <h3>ADA University</h3>
-          <p class="about-card-detail">BSc in Computer Science</p>
-          <p class="about-card-period">2025 – Present</p>
-          <h4 class="about-card-detail">Relevant Coursework</h4>
-          <ul class="about-list">
-            <li>Introduction to Networks</li>
-            <li>Programming Principles I</li>
-            <li>Principles of Information Systems</li>
-            <li>Discrete Structures</li>
-          </ul>
-          <span class="about-status">In Progress</span>
-        </article>
-
-        <article class="about-info-card">
-          <p class="about-card-kicker">02 / PROFESSIONAL EXPERIENCE</p>
-          <h2>Experience</h2>
-          <h3>Cybernet LLC</h3>
-          <p class="about-card-detail">Help Desk Intern</p>
-          <p class="about-card-period">June 2026 – August 2026</p>
-          <ul class="about-list">
-            <li>Performed Windows troubleshooting and resolved basic operating system issues.</li>
-            <li>Assisted with basic router and switch configuration.</li>
-            <li>Registered users in the turnstile access control system.</li>
-          </ul>
-          <span class="about-status">Completed</span>
-        </article>
-
-        <article class="about-info-card">
-          <p class="about-card-kicker">03 / TRAINING</p>
-          <h2>Training</h2>
-          <h3>MilliSec</h3>
-          <p class="about-card-detail">Red Team Course</p>
-          <p class="about-card-period">December 2026 – Present</p>
-          <p class="about-card-description">Currently developing knowledge of cybersecurity concepts and offensive security through theoretical learning and hands-on labs.</p>
-          <span class="about-status">In Progress</span>
-        </article>
-      </div>
-    </section>
-
-    <section class="about-section about-container" aria-labelledby="skills-heading">
-      <div class="about-section-heading">
-        <p class="about-eyebrow"><span aria-hidden="true"></span> TECHNICAL SKILLS</p>
-        <h2 id="skills-heading">Areas of focus<span>.</span></h2>
-      </div>
-      <div class="about-card-grid about-card-grid-three">
-        <article class="about-info-card skill-card">
-          <p class="about-card-kicker">01 / SYSTEMS &amp; CONNECTIVITY</p>
-          <h3>Networking</h3>
-          <ul class="about-list">
-            <li>Linux Environment</li>
-            <li>TCP/IP Fundamentals</li>
-            <li>OSI Model</li>
-            <li>IPv4 Addressing and Subnetting</li>
-            <li>DHCP Server Configuration</li>
-            <li>Basic Router and Switch Configuration</li>
-            <li>Hands-on Network Analysis with Wireshark</li>
-            <li>Network Simulation using Cisco Packet Tracer</li>
-          </ul>
-        </article>
-
-        <article class="about-info-card skill-card">
-          <p class="about-card-kicker">02 / LANGUAGES</p>
-          <h3>Programming</h3>
-          <ul class="about-list">
-            <li>Python</li>
-            <li>C</li>
-            <li>C++</li>
-            <li>C# (Object-Oriented Programming)</li>
-          </ul>
-        </article>
-
-        <article class="about-info-card skill-card">
-          <p class="about-card-kicker">03 / TECHNICAL SUPPORT</p>
-          <h3>IT Support</h3>
-          <ul class="about-list">
-            <li>Windows Troubleshooting</li>
-            <li>Hardware Troubleshooting</li>
-            <li>Software Troubleshooting</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section class="about-section about-container" aria-labelledby="certificates-heading">
-      <div class="about-section-heading">
-        <p class="about-eyebrow"><span aria-hidden="true"></span> CERTIFICATIONS &amp; ACHIEVEMENTS</p>
-        <h2 id="certificates-heading">Recognition &amp; milestones<span>.</span></h2>
-      </div>
-      <div class="about-card-grid about-card-grid-two">
-        <article class="about-info-card certificate-card">
-          <a class="certificate-image-link" href="images/certificate.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open Help Desk Internship Certificate image in a new tab">
-            <img class="certificate-image" src="images/certificate.jpg" alt="Help Desk internship certificate from Cybernet LLC">
-          </a>
-          <div class="certificate-details">
-            <p class="about-card-kicker">COMPLETED</p>
-            <h3>Help Desk Internship Certificate</h3>
-            <dl class="certificate-facts">
-              <div><dt>Organization</dt><dd>Cybernet LLC</dd></div>
-              <div><dt>Period</dt><dd>June 2026 – August 2026</dd></div>
-              <div><dt>Status</dt><dd>Completed</dd></div>
-            </dl>
+    <section class="ops-prologue ops-container" data-prologue aria-labelledby="prologue-title">
+      <div class="ops-prologue-copy">
+        <p class="ops-eyebrow"><span class="ops-live-dot" aria-hidden="true"></span> CYBER OPS / PERSONAL FIELD LOG</p>
+        <p class="ops-overline">SECURE CHANNEL // OPERATOR PROFILE</p>
+        <h1 id="prologue-title">THE OPERATOR<br><span>JOURNEY</span><i aria-hidden="true">_</i></h1>
+        <p class="ops-prologue-intro">Every path into cybersecurity starts somewhere. Follow mine, chapter by chapter—from the first university courses to the mission ahead.</p>
+        <div class="ops-terminal" aria-label="System initialization">
+          <div class="ops-terminal-bar"><span><i></i><i></i><i></i></span><span>journey://initialize</span><span>● LIVE</span></div>
+          <div class="ops-terminal-body" aria-hidden="true">
+            <p class="ops-terminal-line is-initializing"><span>&gt;</span> Establishing secure route<span class="ops-terminal-result"> READY</span></p>
+            <p class="ops-terminal-line is-initializing"><span>&gt;</span> Locating operator field log<span class="ops-terminal-result"> FOUND</span></p>
+            <p class="ops-terminal-line is-initializing"><span>&gt;</span> Chapters ahead<span class="ops-terminal-result"> 06</span></p>
+            <p class="ops-terminal-line ops-terminal-last is-initializing"><span>&gt;</span> Awaiting operator input<span class="ops-terminal-cursor"></span></p>
           </div>
-        </article>
-
-        <article class="about-info-card certificate-card">
-          <a class="certificate-image-link" href="images/excellence.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open Certificate of Academic Excellence image in a new tab">
-            <img class="certificate-image" src="images/excellence.jpg" alt="ADA University Certificate of Academic Excellence for Spring 2026">
-          </a>
-          <div class="certificate-details">
-            <p class="about-card-kicker">ACADEMIC RECOGNITION</p>
-            <h3>Certificate of Academic Excellence</h3>
-            <dl class="certificate-facts">
-              <div><dt>Organization</dt><dd>ADA University</dd></div>
-              <div><dt>Recognition</dt><dd>List of High Performance</dd></div>
-              <div><dt>Semester</dt><dd>Spring 2026</dd></div>
-            </dl>
+        </div>
+        <button class="ops-primary-button" type="button" data-enter-journey>
+          <span data-enter-label>ENTER THE SYSTEM</span><span class="ops-button-arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+      <div class="ops-prologue-art" aria-hidden="true">
+        <div class="ops-scan-frame">
+          <span class="ops-frame-corner ops-corner-tl"></span>
+          <span class="ops-frame-corner ops-corner-tr"></span>
+          <span class="ops-frame-corner ops-corner-bl"></span>
+          <span class="ops-frame-corner ops-corner-br"></span>
+          <div class="ops-radar">
+            <span class="ops-radar-ring ops-radar-ring-one"></span>
+            <span class="ops-radar-ring ops-radar-ring-two"></span>
+            <span class="ops-radar-ring ops-radar-ring-three"></span>
+            <span class="ops-radar-crosshair ops-radar-crosshair-x"></span>
+            <span class="ops-radar-crosshair ops-radar-crosshair-y"></span>
+            <span class="ops-radar-sweep"></span>
+            <span class="ops-radar-center">KM</span>
+            <span class="ops-radar-point ops-point-one"></span>
+            <span class="ops-radar-point ops-point-two"></span>
+            <span class="ops-radar-point ops-point-three"></span>
           </div>
-        </article>
+          <div class="ops-art-coordinates"><span>PROFILE SIGNAL</span><strong>LOCKED / READY</strong></div>
+        </div>
+        <div class="ops-prologue-art-caption"><span>FIELD LOG</span><span>01 — 06</span></div>
+      </div>
+      <div class="ops-prologue-watermark" aria-hidden="true">FIELD LOG / 026</div>
+    </section>
+
+    <section class="ops-journey" data-journey-app aria-label="Operator journey" hidden>
+      <div class="ops-journey-top">
+        <a class="ops-journey-identity" href="index.html" aria-label="Return to Kanan Mahmudlu's portfolio home">
+          <span class="ops-journey-mark" aria-hidden="true">KM</span>
+          <span><strong>OPERATOR JOURNEY</strong><small>PERSONAL FIELD LOG</small></span>
+        </a>
+        <div class="ops-journey-progress">
+          <div class="ops-progress-heading">
+            <span data-current-chapter>CHAPTER 01 / 06</span>
+            <span><span data-completed-count>00</span> CLEARED</span>
+          </div>
+          <div class="ops-progress-track" role="progressbar" aria-label="Chapters completed" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0">
+            <span class="ops-progress-fill" data-progress-fill></span>
+          </div>
+          <nav class="ops-chapter-index" aria-label="Jump to the current or a completed chapter">
+            <button type="button" data-chapter-step="beginning" aria-label="Chapter 1: The Beginning"><span>01</span></button>
+            <button type="button" data-chapter-step="field" aria-label="Chapter 2: First Field Experience" disabled><span>02</span></button>
+            <button type="button" data-chapter-step="skills" aria-label="Chapter 3: Building Skills" disabled><span>03</span></button>
+            <button type="button" data-chapter-step="cybersecurity" aria-label="Chapter 4: Entering Cybersecurity" disabled><span>04</span></button>
+            <button type="button" data-chapter-step="achievements" aria-label="Chapter 5: Achievements" disabled><span>05</span></button>
+            <button type="button" data-chapter-step="mission" aria-label="Chapter 6: The Mission Ahead" disabled><span>06</span></button>
+          </nav>
+        </div>
+        <div class="ops-journey-rewards">
+          <span class="ops-xp-icon" aria-hidden="true">✳</span>
+          <span><small>FIELD XP</small><strong><span data-xp-total>000</span></strong></span>
+          <button class="ops-restart-button" type="button" data-request-restart aria-label="Restart the journey">RESTART</button>
+        </div>
+      </div>
+
+      <nav class="ops-scene-navigation" aria-label="Chapter navigation">
+        <button class="ops-arrow-button ops-arrow-previous" type="button" data-journey-previous aria-label="Previous chapter" aria-keyshortcuts="ArrowLeft">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7 7-7-7 7-7"/></svg>
+          <span class="ops-arrow-caption">PREVIOUS</span>
+        </button>
+        <button class="ops-arrow-button ops-arrow-next" type="button" data-journey-next aria-label="Next chapter" aria-keyshortcuts="ArrowRight Space Enter">
+          <span class="ops-arrow-caption">CONTINUE</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+        </button>
+      </nav>
+
+      <div class="ops-chapter-stream" data-chapter-stream>
+        <section class="ops-story-chapter" id="chapter-beginning" data-chapter="beginning" data-scene="beginning" aria-labelledby="beginning-title">
+          <div class="ops-scene-ambient" aria-hidden="true"><span class="ops-scene-grid"></span><span class="ops-scene-orbit"></span><span class="ops-scene-beacon"></span></div>
+          <div class="ops-chapter-inner">
+            <header class="ops-chapter-header">
+              <p class="ops-chapter-eyebrow ops-reveal-item" data-reveal-item="beginning-kicker"><span>CHAPTER 01</span><i>/</i> THE BEGINNING</p>
+              <h1 id="beginning-title" class="ops-reveal-item" data-reveal-item="beginning-title">The Beginning</h1>
+              <p class="ops-chapter-lead ops-reveal-item" data-reveal-item="beginning-lead">ADA University is where the first signals came into focus.</p>
+            </header>
+            <div class="ops-chapter-body">
+              <div class="ops-story-copy ops-reveal-item" data-reveal-item="beginning-story">
+                <p>I am a Computer Science student at ADA University. Throughout my time at university, I have had the opportunity to expand my knowledge of IT through different courses and to understand various areas of this field more clearly.</p>
+                <p>In particular, courses such as Principles of Information Systems, Introduction to Networks, and Programming Principles I have helped me build my knowledge of network technologies, programming, and information systems.</p>
+              </div>
+              <div class="ops-education-layout">
+                <section class="ops-education-record ops-reveal-item" data-reveal-item="beginning-degree" aria-labelledby="education-record-title">
+                  <span class="ops-data-label">ACADEMIC RECORD / ADA UNIVERSITY</span>
+                  <h2 id="education-record-title">BSc in Computer Science</h2>
+                  <p class="ops-record-period">2025 – Present <span class="ops-status-pill">IN PROGRESS</span></p>
+                  <div class="ops-education-seal" aria-hidden="true"><span>ADA</span><i>UNIVERSITY</i></div>
+                </section>
+                <section class="ops-course-files" aria-labelledby="course-files-title">
+                  <div class="ops-module-heading ops-reveal-item" data-reveal-item="beginning-course-heading">
+                    <span class="ops-data-label">COURSEWORK / 04 RECORDS</span>
+                    <h2 id="course-files-title">First signals.</h2>
+                  </div>
+                  <ol class="ops-course-list">
+                    <li class="ops-course-file ops-reveal-item" data-reveal-item="beginning-course-networks"><span>01</span><strong>Introduction to Networks</strong><i aria-hidden="true">↗</i></li>
+                    <li class="ops-course-file ops-reveal-item" data-reveal-item="beginning-course-programming"><span>02</span><strong>Programming Principles I</strong><i aria-hidden="true">↗</i></li>
+                    <li class="ops-course-file ops-reveal-item" data-reveal-item="beginning-course-systems"><span>03</span><strong>Principles of Information Systems</strong><i aria-hidden="true">↗</i></li>
+                    <li class="ops-course-file ops-reveal-item" data-reveal-item="beginning-course-discrete"><span>04</span><strong>Discrete Structures</strong><i aria-hidden="true">↗</i></li>
+                  </ol>
+                </section>
+              </div>
+            </div>
+            <p class="ops-chapter-status" data-chapter-status="beginning" role="status" aria-live="polite"></p>
+            <span class="ops-chapter-tail ops-reveal-item" data-reveal-item="beginning-tail" aria-hidden="true"></span>
+          </div>
+        </section>
+
+        <section class="ops-story-chapter" id="chapter-field" data-chapter="field" data-scene="field" aria-labelledby="field-title">
+          <div class="ops-scene-ambient" aria-hidden="true"><span class="ops-scene-grid"></span><span class="ops-scene-orbit"></span><span class="ops-scene-beacon"></span></div>
+          <div class="ops-chapter-inner">
+            <header class="ops-chapter-header">
+              <p class="ops-chapter-eyebrow ops-reveal-item" data-reveal-item="field-kicker"><span>CHAPTER 02</span><i>/</i> FIRST FIELD EXPERIENCE</p>
+              <h1 id="field-title" class="ops-reveal-item" data-reveal-item="field-title">First Field Experience</h1>
+              <p class="ops-chapter-lead ops-reveal-item" data-reveal-item="field-lead">A first look at how technical support works in a real environment.</p>
+            </header>
+            <div class="ops-chapter-body">
+              <div class="ops-story-copy ops-reveal-item" data-reveal-item="field-story">
+                <p>While completing my Help Desk internship at Cybernet LLC, I became familiar with a real working environment. I had the opportunity to learn how daily tasks are carried out, how technical problems are resolved, and how different departments operate.</p>
+              </div>
+              <section class="ops-field-scene" aria-labelledby="field-scene-title">
+                <div class="ops-field-intro ops-reveal-item" data-reveal-item="field-overview">
+                  <span class="ops-data-label">CYBERNET LLC / HELP DESK INTERN</span>
+                  <h2 id="field-scene-title">Inside the support desk.</h2>
+                  <p class="ops-record-period">June 2026 – August 2026 <span class="ops-status-pill ops-status-complete">COMPLETED</span></p>
+                </div>
+                <div class="ops-field-logs">
+                  <article class="ops-field-log ops-reveal-item" data-reveal-item="field-windows">
+                    <span class="ops-log-index">01</span><div><small>FIELD LOG / WINDOWS</small><h3>Operating system support</h3><p>Performed Windows troubleshooting and resolved basic operating system issues.</p></div>
+                  </article>
+                  <article class="ops-field-log ops-reveal-item" data-reveal-item="field-networking">
+                    <span class="ops-log-index">02</span><div><small>FIELD LOG / NETWORKING</small><h3>Router and switch configuration</h3><p>Assisted with basic router and switch configuration.</p></div>
+                  </article>
+                  <article class="ops-field-log ops-reveal-item" data-reveal-item="field-access">
+                    <span class="ops-log-index">03</span><div><small>FIELD LOG / ACCESS CONTROL</small><h3>Turnstile access system</h3><p>Registered users in the turnstile access control system.</p></div>
+                  </article>
+                </div>
+              </section>
+            </div>
+            <p class="ops-chapter-status" data-chapter-status="field" role="status" aria-live="polite"></p>
+            <span class="ops-chapter-tail ops-reveal-item" data-reveal-item="field-tail" aria-hidden="true"></span>
+          </div>
+        </section>
+
+        <section class="ops-story-chapter" id="chapter-skills" data-chapter="skills" data-scene="skills" aria-labelledby="skills-title">
+          <div class="ops-scene-ambient" aria-hidden="true"><span class="ops-scene-grid"></span><span class="ops-scene-orbit"></span><span class="ops-scene-beacon"></span></div>
+          <div class="ops-chapter-inner">
+            <header class="ops-chapter-header">
+              <p class="ops-chapter-eyebrow ops-reveal-item" data-reveal-item="skills-kicker"><span>CHAPTER 03</span><i>/</i> BUILDING SKILLS</p>
+              <h1 id="skills-title" class="ops-reveal-item" data-reveal-item="skills-title">Building Skills</h1>
+              <p class="ops-chapter-lead ops-reveal-item" data-reveal-item="skills-lead">Three connected paths, drawn from the skills already in my toolkit.</p>
+            </header>
+            <div class="ops-chapter-body">
+              <p class="ops-story-copy ops-story-lead ops-reveal-item" data-reveal-item="skills-story">Each connection represents an area I’m developing through my Computer Science studies and technical experience.</p>
+              <section class="ops-skill-network" aria-label="Networking, programming, and IT support skills">
+                <svg class="ops-network-lines" viewBox="0 0 900 190" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M150 80 450 140 750 80M150 80 450 30 750 80"/>
+                  <circle cx="150" cy="80" r="4"/><circle cx="450" cy="30" r="4"/><circle cx="450" cy="140" r="4"/><circle cx="750" cy="80" r="4"/>
+                </svg>
+                <article class="ops-skill-node ops-skill-networking ops-reveal-item" data-reveal-item="skills-networking">
+                  <span class="ops-skill-node-index">NODE 01 / CONNECTIVITY</span><h2>Networking</h2>
+                  <ul><li>Linux Environment</li><li>TCP/IP Fundamentals</li><li>OSI Model</li><li>IPv4 Addressing and Subnetting</li><li>DHCP Server Configuration</li><li>Basic Router and Switch Configuration</li><li>Hands-on Network Analysis with Wireshark</li><li>Network Simulation using Cisco Packet Tracer</li></ul>
+                </article>
+                <article class="ops-skill-node ops-skill-programming ops-reveal-item" data-reveal-item="skills-programming">
+                  <span class="ops-skill-node-index">NODE 02 / LANGUAGES</span><h2>Programming</h2>
+                  <ul><li>Python</li><li>C</li><li>C++</li><li>C# (Object-Oriented Programming)</li></ul>
+                </article>
+                <article class="ops-skill-node ops-skill-support ops-reveal-item" data-reveal-item="skills-support">
+                  <span class="ops-skill-node-index">NODE 03 / TECHNICAL SUPPORT</span><h2>IT Support</h2>
+                  <ul><li>Windows Troubleshooting</li><li>Hardware Troubleshooting</li><li>Software Troubleshooting</li></ul>
+                </article>
+              </section>
+            </div>
+            <p class="ops-chapter-status" data-chapter-status="skills" role="status" aria-live="polite"></p>
+            <span class="ops-chapter-tail ops-reveal-item" data-reveal-item="skills-tail" aria-hidden="true"></span>
+          </div>
+        </section>
+
+        <section class="ops-story-chapter" id="chapter-cybersecurity" data-chapter="cybersecurity" data-scene="cybersecurity" aria-labelledby="cybersecurity-title">
+          <div class="ops-scene-ambient" aria-hidden="true"><span class="ops-scene-grid"></span><span class="ops-scene-orbit"></span><span class="ops-scene-beacon"></span></div>
+          <div class="ops-chapter-inner">
+            <header class="ops-chapter-header">
+              <p class="ops-chapter-eyebrow ops-reveal-item" data-reveal-item="cybersecurity-kicker"><span>CHAPTER 04</span><i>/</i> ENTERING CYBERSECURITY</p>
+              <h1 id="cybersecurity-title" class="ops-reveal-item" data-reveal-item="cybersecurity-title">Entering Cybersecurity</h1>
+              <p class="ops-chapter-lead ops-reveal-item" data-reveal-item="cybersecurity-lead">A learning path in progress, with theoretical study and hands-on labs.</p>
+            </header>
+            <div class="ops-chapter-body">
+              <div class="ops-story-copy ops-reveal-item" data-reveal-item="cybersecurity-story">
+                <p>Currently, I am participating in a Red Team course at MilliSec. I am still at the beginning of my cybersecurity journey, and I am gradually expanding my knowledge by working on hands-on labs and learning fundamental concepts.</p>
+              </div>
+              <section class="ops-training-transmission ops-reveal-item" data-reveal-item="cybersecurity-course" aria-labelledby="training-title">
+                <div class="ops-transmission-visual" aria-hidden="true"><span class="ops-transmission-ring"></span><span class="ops-transmission-core">M</span><span class="ops-transmission-pulse"></span></div>
+                <div class="ops-training-copy">
+                  <span class="ops-data-label">ACTIVE TRAINING / NOT A CERTIFICATION</span>
+                  <h2 id="training-title">MilliSec</h2>
+                  <p class="ops-course-name">Red Team Course</p>
+                  <div class="ops-training-meta"><span>December 2026 – Present</span><span class="ops-status-pill">IN PROGRESS</span></div>
+                  <p class="ops-training-description">Currently developing knowledge of cybersecurity concepts and offensive security through theoretical learning and hands-on labs.</p>
+                </div>
+              </section>
+            </div>
+            <p class="ops-chapter-status" data-chapter-status="cybersecurity" role="status" aria-live="polite"></p>
+            <span class="ops-chapter-tail ops-reveal-item" data-reveal-item="cybersecurity-tail" aria-hidden="true"></span>
+          </div>
+        </section>
+
+        <section class="ops-story-chapter" id="chapter-achievements" data-chapter="achievements" data-scene="achievements" aria-labelledby="achievements-title">
+          <div class="ops-scene-ambient" aria-hidden="true"><span class="ops-scene-grid"></span><span class="ops-scene-orbit"></span><span class="ops-scene-beacon"></span></div>
+          <div class="ops-chapter-inner">
+            <header class="ops-chapter-header">
+              <p class="ops-chapter-eyebrow ops-reveal-item" data-reveal-item="achievements-kicker"><span>CHAPTER 05</span><i>/</i> ACHIEVEMENTS</p>
+              <h1 id="achievements-title" class="ops-reveal-item" data-reveal-item="achievements-title">Achievements</h1>
+              <p class="ops-chapter-lead ops-reveal-item" data-reveal-item="achievements-lead">A record of completed work and academic recognition.</p>
+            </header>
+            <div class="ops-chapter-body">
+              <p class="ops-story-copy ops-story-lead ops-reveal-item" data-reveal-item="achievements-story">Two milestones in the record—each a reminder of how far the journey has come.</p>
+              <section class="ops-achievement-archive" aria-label="Certificates and academic recognition">
+                <article class="ops-certificate-record ops-reveal-item" data-reveal-item="achievement-internship">
+                  <div class="ops-certificate-heading"><span class="ops-certificate-index">ARCHIVE 01 / COMPLETED</span><h2>Help Desk Internship Certificate</h2></div>
+                  <a class="ops-certificate-image-link" href="images/certificate.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open Help Desk Internship Certificate image in a new tab">
+                    <img src="images/certificate.jpg" alt="Help Desk internship certificate from Cybernet LLC">
+                    <span>OPEN FULL IMAGE ↗</span>
+                  </a>
+                  <dl><div><dt>Organization</dt><dd>Cybernet LLC</dd></div><div><dt>Period</dt><dd>June 2026 – August 2026</dd></div><div><dt>Status</dt><dd>Completed</dd></div></dl>
+                </article>
+                <article class="ops-certificate-record ops-reveal-item" data-reveal-item="achievement-academic">
+                  <div class="ops-certificate-heading"><span class="ops-certificate-index">ARCHIVE 02 / ACADEMIC RECOGNITION</span><h2>Certificate of Academic Excellence</h2></div>
+                  <a class="ops-certificate-image-link" href="images/excellence.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open Certificate of Academic Excellence image in a new tab">
+                    <img src="images/excellence.jpg" alt="ADA University Certificate of Academic Excellence for Spring 2026">
+                    <span>OPEN FULL IMAGE ↗</span>
+                  </a>
+                  <dl><div><dt>Organization</dt><dd>ADA University</dd></div><div><dt>Recognition</dt><dd>List of High Performance</dd></div><div><dt>Semester</dt><dd>Spring 2026</dd></div></dl>
+                </article>
+              </section>
+            </div>
+            <p class="ops-chapter-status" data-chapter-status="achievements" role="status" aria-live="polite"></p>
+            <span class="ops-chapter-tail ops-reveal-item" data-reveal-item="achievements-tail" aria-hidden="true"></span>
+          </div>
+        </section>
+
+        <section class="ops-story-chapter" id="chapter-mission" data-chapter="mission" data-scene="mission" aria-labelledby="mission-title">
+          <div class="ops-scene-ambient" aria-hidden="true"><span class="ops-scene-grid"></span><span class="ops-scene-orbit"></span><span class="ops-scene-beacon"></span></div>
+          <div class="ops-chapter-inner">
+            <header class="ops-chapter-header">
+              <p class="ops-chapter-eyebrow ops-reveal-item" data-reveal-item="mission-kicker"><span>CHAPTER 06</span><i>/</i> THE MISSION AHEAD</p>
+              <h1 id="mission-title" class="ops-reveal-item" data-reveal-item="mission-title">The Mission Ahead</h1>
+              <p class="ops-chapter-lead ops-reveal-item" data-reveal-item="mission-lead">The destination is clear. The journey is still unfolding.</p>
+            </header>
+            <div class="ops-chapter-body">
+              <section class="ops-final-objective ops-reveal-item" data-reveal-item="mission-objective" aria-labelledby="objective-title">
+                <div class="ops-objective-reticle" aria-hidden="true"><span></span><i></i></div>
+                <div>
+                  <span class="ops-data-label">LONG-TERM OBJECTIVE / RED TEAM OPERATIONS</span>
+                  <h2 id="objective-title">My future goal is to become a professional in the cybersecurity field, especially in Red Team operations.</h2>
+                  <p>The mission ahead is the work I’m continuing toward.</p>
+                </div>
+                <span class="ops-objective-coordinate">TARGET<br>IN SIGHT</span>
+              </section>
+              <section class="ops-personal-log ops-reveal-item" data-reveal-item="mission-personal" aria-labelledby="personal-log-title">
+                <div class="ops-personal-heading"><span class="ops-data-label">PERSONAL SIGNAL / BEYOND THE SCREEN</span><h2 id="personal-log-title">A little more about me.</h2></div>
+                <p>Besides education and technology, I also love football. In my free time, I enjoy watching football matches and playing football with my friends on mini-pitches. At the same time, I am interested in AI automation and exploring how AI can be used to automate different tasks and processes.</p>
+                <ul class="ops-interest-tags" aria-label="Personal interests">
+                  <li>Football</li>
+                  <li>AI Automation</li>
+                  <li>Cybersecurity</li>
+                </ul>
+              </section>
+            </div>
+            <p class="ops-chapter-status" data-chapter-status="mission" role="status" aria-live="polite"></p>
+            <span class="ops-chapter-tail ops-reveal-item" data-reveal-item="mission-tail" aria-hidden="true"></span>
+          </div>
+        </section>
+
+        <section class="ops-finale" data-finale hidden aria-labelledby="finale-title">
+          <div class="ops-finale-signal" aria-hidden="true"><span></span><span></span><span></span><i>KM</i></div>
+          <p class="ops-eyebrow"><span class="ops-live-dot" aria-hidden="true"></span> ALL CHAPTERS TRANSMITTED</p>
+          <p class="ops-finale-overline">CYBER OPS / JOURNEY COMPLETE</p>
+          <h1 id="finale-title" tabindex="-1">MISSION<br><span>COMPLETE</span><i aria-hidden="true">.</i></h1>
+          <p class="ops-finale-copy">You’ve followed the route so far. The next steps are still ahead—this is where the mission begins.</p>
+          <div class="ops-finale-stats" aria-label="Journey results">
+            <div><small>CHAPTERS CLEARED</small><strong><span data-finale-chapters>06</span> / 06</strong></div>
+            <div><small>XP EARNED</small><strong><span data-finale-xp>600</span> XP</strong></div>
+            <div><small>BADGES EARNED</small><strong><span data-finale-badges>06</span></strong></div>
+          </div>
+          <div class="ops-finale-badges" data-finale-badge-list aria-label="Earned journey badges"></div>
+          <div class="ops-finale-actions">
+            <a class="ops-primary-button" href="https://www.linkedin.com/in/kanan-mahmudlu" target="_blank" rel="noopener noreferrer">CONNECT ON LINKEDIN <span class="ops-button-arrow" aria-hidden="true">↗</span></a>
+            <a class="ops-secondary-button" href="index.html">RETURN TO PORTFOLIO <span aria-hidden="true">→</span></a>
+            <button class="ops-secondary-button" type="button" data-review-journey>REVISIT THE JOURNEY <span aria-hidden="true">↺</span></button>
+            <button class="ops-restart-finale" type="button" data-request-restart>RESTART JOURNEY</button>
+          </div>
+        </section>
       </div>
     </section>
 
-    <section class="about-section about-container about-interests-section" aria-labelledby="interests-heading">
-      <div class="about-section-heading">
-        <p class="about-eyebrow"><span aria-hidden="true"></span> BEYOND THE SCREEN</p>
-        <h2 id="interests-heading">Interests<span>.</span></h2>
-      </div>
-      <ul class="about-interest-tags">
-        <li>Football</li>
-        <li>AI Automation</li>
-        <li>Cybersecurity</li>
-      </ul>
-    </section>
+    <dialog class="ops-restart-dialog" data-restart-dialog aria-labelledby="restart-title" aria-describedby="restart-description">
+      <form method="dialog">
+        <p class="ops-dialog-kicker">SYSTEM CONTROL / RESET</p>
+        <h2 id="restart-title">Restart the journey?</h2>
+        <p id="restart-description">Your saved chapter progress, XP, and badges will be cleared from this browser.</p>
+        <div class="ops-dialog-actions">
+          <button class="ops-secondary-button" type="button" data-cancel-restart>KEEP PROGRESS</button>
+          <button class="ops-primary-button" type="button" data-confirm-restart>RESET JOURNEY</button>
+        </div>
+      </form>
+    </dialog>
+    <div class="ops-journey-toast" data-journey-toast role="status" aria-live="polite"></div>
+    <p class="ops-live-announcement" data-live-announcement aria-live="polite" aria-atomic="true"></p>
   </main>
 
   <footer class="site-footer">
